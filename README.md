@@ -1,7 +1,5 @@
 # NIP_Movie-Ticket-Booking-Management_Aakash_Kamaraj
 
-# Movie Ticket Booking Management
-
 ## Project
 Movie Ticket Booking Management Application
 
